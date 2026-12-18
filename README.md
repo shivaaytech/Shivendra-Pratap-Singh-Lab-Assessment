@@ -1,6 +1,8 @@
 # Shivendra-Pratap-Singh-Lab-Assessment
 GOT-A training in Artificial Intelligence under FSK Prime Project
+
 Lab Assignment 1
+
  Create a visualization for Khubh Mela data. 
 1. Plot the number of visitors over different days (Line Plot). 
 2. Show the distribution of participants by city (Bar Chart). 

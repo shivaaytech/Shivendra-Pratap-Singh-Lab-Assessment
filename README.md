@@ -1,4 +1,8 @@
 # Shivendra-Pratap-Singh-Lab-Assessment
+Name:Shivendra Pratap Singh
+Employee code:8000
+Email-id:shivendra.singh91@nic.in
+
 GOT-A training in Artificial Intelligence under FSK Prime Project
 
 Lab Assignment 1
